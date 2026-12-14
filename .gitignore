@@ -1,0 +1,7 @@
+# Pengaturan database pribadi (berisi password)
+config.php
+
+# File sampah editor / sistem
+.vscode/
+.DS_Store
+Thumbs.db
